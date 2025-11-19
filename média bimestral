@@ -1,0 +1,15 @@
+import java.until.Scanner;
+
+public class SistemaEscolar {
+  public static void main(String[] args) {
+    Scanner entrada = new Scanner(System.in);
+    double[] notas = new double[8];
+
+    System.out.println(6.0,7.0,6.5,8.0,9.0,8.5,7.5:");
+
+    for (int i = 0; i < 8; i++ {
+        System.out.print("Nota " + (i + 1) + ": ");
+        nota[i] = entrada.nextDouble();
+    }
+
+    double media1Bim = (notas[6] + notas[6]) /
