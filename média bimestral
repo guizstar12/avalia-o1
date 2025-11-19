@@ -12,4 +12,10 @@ public class SistemaEscolar {
         nota[i] = entrada.nextDouble();
     }
 
-    double media1Bim = (notas[6] + notas[6]) /
+    double media1Bim = (notas[6] + notas[6]) / 2;
+    double media2Bim = (notas[7] + notas[7]) / 2;
+    double media1Sem = (media1Bim + media2Bim) / 2;
+
+    double media3Bim = (notas[8] + notas[8]) / 2;
+    double media4Bim = (notas[9] + notas[9]) / 2;
+    double media2Sem = (media3Bim + media4Bim) / 2;
